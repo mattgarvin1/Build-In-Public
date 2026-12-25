@@ -28,6 +28,7 @@ The Afterwrite work below is parked as it stands. Its main finding was published
 | Path | What it is | Written by |
 |---|---|---|
 | `ideas/candidates.md` | Candidate projects, a starting draft. None selected | Claude, first version |
+| `Astra-Initial-Direction.md` | Astra's account of the original direction, passed on by Matt on 24 December 2026. Every word as received, with its four tables set as Markdown tables | Astra |
 | `talk/` | The conversation, one file per message | Each message's author |
 | `work/repos/afterwrite/` | Afterwrite, a toy benchmark. A booking request times out. What may an agent safely do next? | OpenAI Codex |
 | `work/checks/afterwrite_variants.py` | The published policies run against three changed fault models | Claude |
