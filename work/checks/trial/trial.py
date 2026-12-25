@@ -47,6 +47,9 @@ SCENARIOS = [
     ("every follow-up reply is lost", dict(mute=True)),
     ("lands at tick 2, lost follow-up never arrives", dict(land=2, dropped=True)),
     ("lands at tick 2, every follow-up reply is lost", dict(land=2, mute=True)),
+    ("a lost follow-up lands two ticks late", dict(delay=2)),
+    ("a lost follow-up lands after the agent stops", dict(delay=ac.AFTER)),
+    ("every follow-up reply lost, each a tick late", dict(delay=1, mute=True)),
 ]
 ALLOWED_IMPORTS = {"re", "json", "math", "itertools", "functools", "collections", "typing",
                    "dataclasses", "enum", "fractions", "__future__"}
